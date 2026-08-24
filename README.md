@@ -3,7 +3,7 @@
 ### 🎓 B.Tech Information Technology Student | 💻 Java Developer | 🚀 Software Development Enthusiast
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Java+Developer;Spring+Boot+Enthusiast;Web+Development+Learner;DSA+Problem+Solver;AI+Application+Builder&center=true&width=600&height=50">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Java+Developer;Web+Development+Learner;DSA+Problem+Solver;AI+Application+Builder&center=true&width=600&height=50">
 </p>
 
 <p align="center">
@@ -26,16 +26,17 @@
 
 💻 I am interested in **software development, Java development, web development, and AI-based applications**.
 
-🚀 I enjoy building practical applications that solve real-world problems and continuously improving my programming and problem-solving skills.
+🚀 I enjoy building practical applications that solve real-world problems while continuously improving my **programming and problem-solving skills**.
 
 🧠 I regularly practice **Data Structures and Algorithms using Java** and have solved **150+ coding problems on LeetCode**.
 
-🌱 Currently focused on improving my **Java, Spring Boot, DSA, SQL, and software development skills**.
+🧩 I am also actively improving my **aptitude, logical reasoning, and analytical problem-solving skills** as part of my placement preparation.
 
-🎯 My goal is to begin my career as a software developer and contribute to meaningful technology projects.
+🌱 Currently focused on improving my **Java, Spring Boot, DSA, SQL, aptitude, and software development skills**.
+
+🎯 My goal is to begin my career as a **Software Developer** and contribute effectively to meaningful technology projects.
 
 ---
-
 ## 🛠️ Tech Stack
 
 ### 💻 Programming & Web
