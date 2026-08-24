@@ -169,25 +169,6 @@ During my internship, I completed training in **HTML and CSS** and developed a r
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=navee-s2006&show_icons=true&hide_border=true&count_private=true&include_all_commits=true">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navee-s2006&layout=compact&hide_border=true">
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=navee-s2006&hide_border=true">
-</p>
-
----
 
 ## 💻 Coding Journey
 
