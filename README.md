@@ -42,7 +42,7 @@
 ### 💻 Programming & Web
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,html,css,js,ts">
+  <img src="https://skillicons.dev/icons?i=java,html,css,js">
 </p>
 
 ### ⚙️ Frameworks & Backend
@@ -179,13 +179,7 @@ During my internship, I completed training in **HTML and CSS** and developed a r
 * ☕ Practicing **Data Structures & Algorithms using Java**
 * 📚 Continuously improving problem-solving skills
 
-<p align="center">
-  <a href="https://leetcode.com/u/navee20𝐺/">
-    <img src="https://leetcard.jacoblin.cool/navee20𝐺?theme=light&font=baloo&ext=contest">
-  </a>
-</p>
 
----
 
 ## 🧠 Problem Solving
 
@@ -362,7 +356,7 @@ Competitive Coding
 
 I'm interested in opportunities related to:
 
-**Java Development • Software Development • Backend Development • Web Development • AI-based Applications**
+**Java Development • Software Development • Front Development • Web Development • AI-based Applications**
 
 I'm always open to learning, collaborating, and building useful technology solutions.
 
