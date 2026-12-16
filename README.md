@@ -2,9 +2,9 @@
 
 ### 🎓 B.Tech Information Technology Student | 💻 Java Developer | 🚀 Software Development Enthusiast
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=Java+Developer;Web+Development+Learner;DSA+Problem+Solver;AI+Application+Builder&center=true&width=600&height=50">
-</p>
+</p> -->
 
 <p align="center">
   <a href="https://github.com/navee-s2006">
